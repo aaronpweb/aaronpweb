@@ -2,7 +2,7 @@
 
 ### Hi There, I'm Aaron | Full-stack Developer & Designer
 </div>
-I have built project using Python frameworks & libraries for data-science and web-app projects. I like reading books on my free time. I also love playing and watching football. <br> <br>
+I build things that feel possible enough to be missed, I also like reading books, love playing and watching football. <br> <br>
 
 - Currently Working on: <a href="https://github.com/amourdigitalsolutions-tech/" target="_blank" rel="noreferrer"> Amour Trucking-hub </a>
 - Currently learning: **Flutter, Chess, Spanish**
