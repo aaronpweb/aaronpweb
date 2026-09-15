@@ -87,5 +87,5 @@ I build things that feel possible enough to be missed, I also like reading books
 - Reach me at **aaronteshale138@gmail.com**
 -  Join The [Community](https://t.me/The_Aaron_perspective)
 -  [Sponsor my work](https://github.com/sponsors/Aaron-pweb/)
-
+-  [View My Portfolio](https://www.aaronpweb.dev) 
 --- 
