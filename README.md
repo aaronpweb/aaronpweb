@@ -1,4 +1,3 @@
-#### ![Profile Views](https://komarev.com/ghpvc/?username=Aaron-pweb)<div>
 ### Hi There, I'm Aaron | Full-stack Developer & Designer
 </div>
 I build things that feel possible enough to be missed, I also like reading books, love playing and watching football. <br> <br>
